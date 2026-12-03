@@ -50,6 +50,7 @@ class Solution
         if(root.left==null && root.right==null)
         {
             //a leaf node last one has no children
+            
             sum=sum+currNumber;
             return;
         }
