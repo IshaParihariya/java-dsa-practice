@@ -35,6 +35,25 @@ class Fibo2
         
         return arr[n];
     }
+    //trying to reduce space complexity here
+    public int fibo1(int n)
+    {
+        //as we need to get the nth fibanacci number so
+        int prev1=0;
+        
+        int prev2=1;
+        
+        for(int i=2;i<=n;i++)
+        {
+            int curr=prev1+prev2;
+            
+            prev1=prev2;
+            
+            prev2=curr;
+        }
+        
+        return prev2;
+    }
 }
 //dp -> memorisation
 class Fibo3
