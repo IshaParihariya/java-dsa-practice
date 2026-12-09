@@ -36,6 +36,8 @@ class Fibo2
         return arr[n];
     }
     //trying to reduce space complexity here
+    // tc: O(N)
+    // sc: O(1)
     public int fibo1(int n)
     {
         //as we need to get the nth fibanacci number so
