@@ -35,6 +35,25 @@ class Solution
         }
 
         return Math.min(fun(0,arr,cost,N),fun(1,arr,cost,N)); //start from 0th stair and 1st stair with given costs
+        
+        
+        /*
+        NITE : if k steps we can take 
+        
+        int minCost = Integer.MAX_VALUE;
+
+        for(int jump = 1; jump <= K; jump++)
+        {
+            if(stair + jump < N)
+            {
+                int currCost = fun(stair + jump, arr, cost, N, K);
+
+                minCost = Math.min(minCost, currCost);
+            }
+        }
+
+        return arr[stair] = cost[stair] + minCost;
+        */
     }
 }
 public class Leetcode746 {
