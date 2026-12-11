@@ -43,6 +43,8 @@ class Solution
     }
 }
 //using memorisation 
+// TC: O(N)
+// SC: O(N) + O(N) STACK SPACE
 class Solution1 
 {
     public int fun(int index,int[] nums,int[] arr)
