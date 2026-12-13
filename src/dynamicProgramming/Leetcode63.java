@@ -1,7 +1,7 @@
 
 package dynamicProgramming;
 
-class Solution 
+class Solution63 
 {
     public int fun(int row,int col,int m,int n,int[][] obstacleGrid,int[][] dp)
     {
