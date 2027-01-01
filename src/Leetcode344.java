@@ -1,4 +1,5 @@
-class Solution 
+//very easy actually
+class Solution344 
 {
     public void reverseString(char[] s) 
     {
